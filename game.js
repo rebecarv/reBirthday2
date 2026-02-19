@@ -207,7 +207,7 @@ function updatePipes() {
                 updateScore();
                 
                 // Check for birthday reveal
-                if (score >= 23) {
+                if (score >= /*23*/3) {
                     endGame(true);
                     return;
                 }
